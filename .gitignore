@@ -1,0 +1,42 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+debug_daybook.xml
+*.log
+# --- Node.js ---
+node_modules/
+jspm_packages/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+package-lock.json (optional, but recommended if multiple independent environments exist)
+
+# --- Python / FastAPI ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+ENV/
+venv/
+*.log
+debug_daybook.xml
+
+# --- Environment & Configuration ---
+.env
+.env.local
+.env.production
+
+# --- OS & IDE Junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.user

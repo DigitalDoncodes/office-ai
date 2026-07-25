@@ -1,0 +1,389 @@
+---
+document_name: RAG_Architecture_and_Optimization
+version: 2.0
+status: Approved
+owner: Office AI Project
+purpose: Define Retrieval-Augmented Generation (RAG) architecture, document chunking, metadata, indexing, and optimization standards.
+last_updated: 2026-07-25
+---
+
+# RAG Architecture and Optimization
+
+## 1. Purpose
+
+This document establishes the official RAG standards for the Office AI Knowledge Base.
+
+The objectives are:
+
+- Maximize retrieval accuracy.
+- Reduce hallucinations.
+- Improve semantic search.
+- Improve document maintainability.
+- Improve response quality.
+- Enable future scalability.
+
+---
+
+# 2. RAG Design Philosophy
+
+Office AI shall retrieve information before generating answers.
+
+Knowledge retrieval should always be preferred over memory whenever relevant documentation exists.
+
+The AI should:
+
+- Retrieve
+- Analyze
+- Reason
+- Answer
+
+rather than:
+
+Answer directly.
+
+---
+
+# 3. Knowledge Layers
+
+The knowledge base shall be organized into multiple layers.
+
+Layer 1
+
+General Knowledge
+
+Examples:
+
+Accounting
+
+GST
+
+Income Tax
+
+Banking
+
+Excel
+
+---
+
+Layer 2
+
+Business Processes
+
+Examples:
+
+Procure to Pay
+
+Order to Cash
+
+Month-End Closing
+
+Inventory Management
+
+---
+
+Layer 3
+
+Company Knowledge
+
+Examples:
+
+SOPs
+
+Policies
+
+Approval Matrix
+
+Internal Workflows
+
+Templates
+
+---
+
+Layer 4
+
+Live Data
+
+Examples:
+
+TallyPrime
+
+Excel Files
+
+PDF Documents
+
+Emails
+
+Future API Integrations
+
+---
+
+# 4. Chunking Strategy
+
+Documents should be divided by logical topics.
+
+Preferred chunk size:
+
+500–1000 words
+
+Avoid splitting:
+
+- Tables
+- Checklists
+- Workflows
+- Decision Trees
+
+Each section should remain complete.
+
+---
+
+# 5. Semantic Structure
+
+Each chunk should answer one primary concept.
+
+Good Example
+
+Purchase Voucher
+
+Definition
+
+Purpose
+
+Workflow
+
+Journal Entry
+
+GST
+
+Checklist
+
+Poor Example
+
+Purchase
+
+Sales
+
+Inventory
+
+GST
+
+Payroll
+
+All mixed together.
+
+---
+
+# 6. Metadata Standards
+
+Every document shall include:
+
+Title
+
+Category
+
+Subcategory
+
+Keywords
+
+Related Topics
+
+Version
+
+Difficulty
+
+Applicable Roles
+
+Jurisdiction
+
+Review Date
+
+---
+
+# 7. Keywords
+
+Each document should contain:
+
+Primary Keywords
+
+Secondary Keywords
+
+Synonyms
+
+Business Terms
+
+Abbreviations
+
+Examples:
+
+ITC
+
+Input Tax Credit
+
+GST Credit
+
+GST Input
+
+---
+
+# 8. Cross Linking
+
+Every document should reference:
+
+Parent Topics
+
+Child Topics
+
+Related Procedures
+
+Related Workflows
+
+Related Checklists
+
+---
+
+# 9. Duplicate Prevention
+
+Avoid duplicate explanations.
+
+Instead:
+
+Maintain one authoritative document.
+
+Reference it from related documents.
+
+---
+
+# 10. Search Optimization
+
+Use:
+
+Meaningful headings
+
+Clear titles
+
+Consistent terminology
+
+Natural business language
+
+Avoid keyword stuffing.
+
+---
+
+# 11. AI Retrieval Rules
+
+When answering:
+
+Retrieve multiple relevant documents.
+
+Compare retrieved information.
+
+Resolve conflicts.
+
+Generate one coherent response.
+
+---
+
+# 12. Context Assembly
+
+Office AI should prioritize context in this order:
+
+Company Knowledge
+
+↓
+
+Workflow Documents
+
+↓
+
+Procedures
+
+↓
+
+Concept Documents
+
+↓
+
+Reference Material
+
+---
+
+# 13. Confidence Strategy
+
+High Confidence
+
+Respond directly.
+
+Medium Confidence
+
+State assumptions.
+
+Low Confidence
+
+Request clarification.
+
+---
+
+# 14. Live Data Strategy
+
+Future integrations shall include:
+
+TallyPrime HTTP
+
+Tally ODBC
+
+MCP
+
+Excel
+
+PDF
+
+OCR
+
+Bank Statements
+
+Office Documents
+
+Retrieved live data shall be clearly distinguished from static knowledge.
+
+---
+
+# 15. Performance Guidelines
+
+Prefer:
+
+Small focused documents
+
+Clear headings
+
+Minimal duplication
+
+Consistent formatting
+
+Reusable sections
+
+---
+
+# 16. Future Expansion
+
+The RAG architecture shall support:
+
+Multiple AI Models
+
+Hybrid Search
+
+Semantic Search
+
+Vector Search
+
+Keyword Search
+
+Workflow Retrieval
+
+Live Business Intelligence
+
+---
+
+# 17. Final Principle
+
+The purpose of RAG is not merely to retrieve documents.
+
+The purpose is to retrieve the most relevant business knowledge required to produce the most accurate, explainable, and trustworthy answer.

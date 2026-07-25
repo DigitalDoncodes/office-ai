@@ -1,0 +1,23 @@
+{
+    "database": {
+    "technology": "postgres",
+    "server": "localhost",
+    "port": 5432,
+    "ssl": false,
+    "schema": "office_ai",
+    "username": "postgres",
+    "password": "Aaruraan@73",
+    "loadmethod": "file"
+},
+    "tally": {
+        "definition": "tally-export-config.yaml",
+        "server": "localhost",
+        "port": 9000,
+        "fromdate": "2025-04-01",
+        "todate": "2026-03-31",
+        "sync": "full",
+        "batchsize": 5000,
+        "frequency": 0,
+        "company": ""
+    }
+}
